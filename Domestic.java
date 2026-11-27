@@ -6,12 +6,13 @@ abstract class Animal {
 }
 
 class Cat extends Animal{
+    @Override 
     void sound(){
 System.out.println("cat mooose");
     }
 }
  class Dog extends Animal{
-
+@Override 
     void sound(){
         System.out.println("dog barks");
     }
