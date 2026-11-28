@@ -1,7 +1,4 @@
-/**
- * Ride
- */
- interface Ride {
+interface Ride {
     void start();
 } 
 
